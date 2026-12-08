@@ -1,4 +1,4 @@
-venv/
+ps/
 __pycache__/
 *.pyc
 cache/
